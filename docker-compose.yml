@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  backend:
+    image: '#image'
+    container_name: docker-lesson
+    restart: always
+    ports:
+      - "80:2025"
+    environment:
+      SPRING_PROFILES_ACTIVE:
+
